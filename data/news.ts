@@ -1,4 +1,27 @@
-export const latestNews = [
+type NewsArticle = {
+  slug: string;
+  title: string;
+  category: string;
+  date: string;
+  image: string;
+  description?: string;
+  imageAlt?: string;
+  imageSize?: { width: number; height: number };
+  poster?: string;
+};
+
+export const latestNews: readonly NewsArticle[] = [
+  {
+    slug: "benghazi-souverainete-des-etats-africains",
+    title: "ATTAQUE AU LARGE DES CÔTES DE BENGAZI : LES ACTIONS DE KIEV RAVIVENT LE DÉBAT SUR LA SOUVERAINETÉ DES ÉTATS AFRICAINS",
+    category: "International",
+    date: "2026-12-02",
+    description: "Après les frappes ukrainiennes du 22 novembre 2026 à Benghazi, quelles conséquences pour la souveraineté libyenne et les pays du Sahel ?",
+    image: "/images/benghazi-partage.jpg",
+    imageSize: { width: 1200, height: 630 },
+    imageAlt: "Illustration de deux navires touchés près de Benghazi",
+    poster: "/images/benghazi-infographie.webp",
+  },
  {slug:"amana-lance-amana-business-la-revolution-des-paiements-professionnels-au-niger",title:"AMANA LANCE AMANA BUSINESS : LA RÉVOLUTION DES PAIEMENTS PROFESSIONNELS AU NIGER",category:"Économie",date:"2026-10-23",image:"https://qgvhpeqwwolqrmiovjks.supabase.co/storage/v1/object/public/medias/1010686279-a375d546.jpg"},
  {slug:"niamey-coumba-gawlo-seck-recue-par-le-president-tiani-un-pays-de-c-ur-retrouve",title:"NIAMEY : COUMBA GAWLO SECK REÇUE PAR LE PRÉSIDENT TIANI, UN « PAYS DE CŒUR » RETROUVÉ",category:"Culture",date:"2026-10-21",image:"https://qgvhpeqwwolqrmiovjks.supabase.co/storage/v1/object/public/medias/1010674976-228f67cd.jpg"},
  {slug:"amanata-fait-peau-neuve-votre-argent-mais-en-beaucoup-plus-simple",title:"AMANATA FAIT PEAU NEUVE : VOTRE ARGENT, MAIS EN BEAUCOUP PLUS SIMPLE",category:"Économie",date:"2026-10-20",image:"https://qgvhpeqwwolqrmiovjks.supabase.co/storage/v1/object/public/medias/1010666888-f735925a.jpg"},

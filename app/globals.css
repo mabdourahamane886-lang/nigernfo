@@ -674,3 +674,16 @@ img { max-width:100%; }
   .menu-toggle.bsa-style-menu span::before,
   .menu-toggle.bsa-style-menu span::after { transition: none; }
 }
+
+.article > img.article-poster {
+  display: block;
+  width: 100%;
+  max-width: 660px;
+  height: auto;
+  max-height: none;
+  aspect-ratio: auto;
+  object-fit: contain;
+  margin: 1.5rem auto;
+}
+.article-note { margin: 2rem 0; }
+.article-note a { text-decoration: underline; }
